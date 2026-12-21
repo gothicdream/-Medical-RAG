@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070D0F,50:174A48,100:D4B475&height=230&section=header&text=MEDICAL%20RAG&fontSize=64&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=CLINICAL%20AI%20%2F%20RETRIEVAL%20ENGINEERING&descSize=16&descAlignY=63" width="100%" alt="Medical RAG — Clinical AI / Retrieval Engineering" />
 
-# Medica RAG — Pharma Control AI
+# Medical RAG — Pharma Control AI
 
 ### Evidence first. Intelligence second.
 
