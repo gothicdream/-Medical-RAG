@@ -4,7 +4,7 @@
 
 # Medical RAG
 
-### Evidence first. Intelligence second.
+
 
 **A four-way retrieval-augmented generation research platform for exploring pharmaceutical labeling, knowledge graphs, and evidence-grounded language model responses.**
 
